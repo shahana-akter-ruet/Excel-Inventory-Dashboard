@@ -48,3 +48,7 @@ Industrial & Production Engineering Graduate
 Future MBA Candidate
 
 Aspiring Supply Chain & Business Analytics Professional
+
+📧 Email: shahanaruetipe17@gmail.com
+
+🔗 LinkedIn: www.linkedin.com/in/shahana-akter-ruet
